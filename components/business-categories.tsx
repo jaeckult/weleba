@@ -1,304 +1,341 @@
-import Image from "next/image";
-import Logo01 from "@/public/images/logo-01.svg";
-import Logo02 from "@/public/images/logo-02.svg";
-import Logo03 from "@/public/images/logo-03.svg";
-import Logo04 from "@/public/images/logo-04.svg";
-import Logo05 from "@/public/images/logo-05.svg";
-import Logo06 from "@/public/images/logo-06.svg";
-import Logo07 from "@/public/images/logo-07.svg";
-import Logo08 from "@/public/images/logo-08.svg";
-import Logo09 from "@/public/images/logo-09.svg";
+'use client';
 
-export default function BusinessCategories() {
+import { useState, useRef } from "react";
+
+// Main platform data - organized in circular pattern
+const mainPlatforms = [
+  { id: "airbnb", name: "Airbnb", color: "#FF5A5F", icon: "🏠" },
+  { id: "booking", name: "Booking.com", color: "#003580", icon: "🔵" },
+  { id: "expedia", name: "Expedia", color: "#FF8000", icon: "✈️" },
+  { id: "vrbo", name: "Vrbo", color: "#00A591", icon: "🏡" },
+  { id: "agoda", name: "Agoda", color: "#E22129", icon: "🔴" },
+  { id: "hotels", name: "Hotels.com", color: "#0066CC", icon: "🏨" },
+  { id: "tripadvisor", name: "TripAdvisor", color: "#00A680", icon: "🟢" },
+  { id: "google", name: "Google Travel", color: "#4285F4", icon: "🔷" },
+];
+
+// Secondary platforms for the horizontal marquee
+const marqueePlatforms = [
+  { id: "kayak", name: "Kayak", color: "#0078D2", icon: "🛫" },
+  { id: "orbitz", name: "Orbitz", color: "#0056D2", icon: "🌐" },
+  { id: "travelocity", name: "Travelocity", color: "#00848C", icon: "🌍" },
+  { id: "priceline", name: "Priceline", color: "#0066CC", icon: "💸" },
+  { id: "mrandmrssmith", name: "Mr & Mrs Smith", color: "#8B4513", icon: "🤵" },
+  { id: "hometogo", name: "HomeToGo", color: "#FF6B35", icon: "🧳" },
+  { id: "travelbook", name: "TravelBook", color: "#4B0082", icon: "📘" },
+  { id: "despegar", name: "Despegar", color: "#00A859", icon: "🌴" },
+  { id: "trivago", name: "Trivago", color: "#FF5A5F", icon: "🔍" },
+  { id: "cheapflights", name: "Cheapflights", color: "#FF9900", icon: "🎫" },
+];
+
+// Position coordinates for circular layout
+const getCircularPosition = (index: number, total: number, radius: number) => {
+  const angle = (index * 2 * Math.PI) / total;
+  const x = Math.cos(angle) * radius;
+  const y = Math.sin(angle) * radius;
+  return { x, y };
+};
+
+export default function PlatformIntegrationHub() {
+  const [hoveredPlatform, setHoveredPlatform] = useState<string | null>(null);
+  const marqueeRef = useRef<HTMLDivElement>(null);
+  const circleRadius = 200; // Fixed radius for circular layout
+
   return (
-    <section>
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="pb-12 md:pb-20">
-          {/* Tab panels */}
-          <div className="relative flex h-[324px] items-center justify-center">
-            {/* Small blue dots */}
-            <div className="absolute -z-10">
-              <svg
-                className="fill-blue-500"
-                xmlns="http://www.w3.org/2000/svg"
-                width={164}
-                height={41}
-                viewBox="0 0 164 41"
-                fill="none"
-              >
-                <circle cx={1} cy={8} r={1} fillOpacity="0.24" />
-                <circle cx={1} cy={1} r={1} fillOpacity="0.16" />
-                <circle cx={1} cy={15} r={1} />
-                <circle cx={1} cy={26} r={1} fillOpacity="0.64" />
-                <circle cx={1} cy={33} r={1} fillOpacity="0.24" />
-                <circle cx={8} cy={8} r={1} />
-                <circle cx={8} cy={15} r={1} />
-                <circle cx={8} cy={26} r={1} fillOpacity="0.24" />
-                <circle cx={15} cy={15} r={1} fillOpacity="0.64" />
-                <circle cx={15} cy={26} r={1} fillOpacity="0.16" />
-                <circle cx={8} cy={33} r={1} />
-                <circle cx={1} cy={40} r={1} />
-                <circle
-                  cx={1}
-                  cy={1}
-                  r={1}
-                  transform="matrix(-1 0 0 1 164 7)"
-                  fillOpacity="0.24"
-                />
-                <circle
-                  cx={1}
-                  cy={1}
-                  r={1}
-                  transform="matrix(-1 0 0 1 164 0)"
-                  fillOpacity="0.16"
-                />
-                <circle
-                  cx={1}
-                  cy={1}
-                  r={1}
-                  transform="matrix(-1 0 0 1 164 14)"
-                />
-                <circle
-                  cx={1}
-                  cy={1}
-                  r={1}
-                  transform="matrix(-1 0 0 1 164 25)"
-                  fillOpacity="0.64"
-                />
-                <circle
-                  cx={1}
-                  cy={1}
-                  r={1}
-                  transform="matrix(-1 0 0 1 164 32)"
-                  fillOpacity="0.24"
-                />
-                <circle
-                  cx={1}
-                  cy={1}
-                  r={1}
-                  transform="matrix(-1 0 0 1 157 7)"
-                />
-                <circle
-                  cx={1}
-                  cy={1}
-                  r={1}
-                  transform="matrix(-1 0 0 1 157 14)"
-                />
-                <circle
-                  cx={1}
-                  cy={1}
-                  r={1}
-                  transform="matrix(-1 0 0 1 157 25)"
-                  fillOpacity="0.24"
-                />
-                <circle
-                  cx={1}
-                  cy={1}
-                  r={1}
-                  transform="matrix(-1 0 0 1 150 14)"
-                  fillOpacity="0.64"
-                />
-                <circle
-                  cx={1}
-                  cy={1}
-                  r={1}
-                  transform="matrix(-1 0 0 1 150 25)"
-                  fillOpacity="0.16"
-                />
-                <circle
-                  cx={1}
-                  cy={1}
-                  r={1}
-                  transform="matrix(-1 0 0 1 157 32)"
-                />
-                <circle
-                  cx={1}
-                  cy={1}
-                  r={1}
-                  transform="matrix(-1 0 0 1 164 39)"
-                />
-              </svg>
-            </div>
-            {/* Blue glow */}
-            <div className="absolute -z-10">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width={432}
-                height={160}
-                viewBox="0 0 432 160"
-                fill="none"
-              >
-                <g opacity="0.6" filter="url(#filter0_f_2044_9)">
-                  <path
-                    className="fill-blue-500"
-                    fillRule="evenodd"
-                    clipRule="evenodd"
-                    d="M80 112C62.3269 112 48 97.6731 48 80C48 62.3269 62.3269 48 80 48C97.6731 48 171 62.3269 171 80C171 97.6731 97.6731 112 80 112ZM352 112C369.673 112 384 97.6731 384 80C384 62.3269 369.673 48 352 48C334.327 48 261 62.3269 261 80C261 97.6731 334.327 112 352 112Z"
-                  />
-                </g>
-                <defs>
-                  <filter
-                    id="filter0_f_2044_9"
-                    x={0}
-                    y={0}
-                    width={432}
-                    height={160}
-                    filterUnits="userSpaceOnUse"
-                    colorInterpolationFilters="sRGB"
-                  >
-                    <feFlood floodOpacity={0} result="BackgroundImageFix" />
-                    <feBlend
-                      mode="normal"
-                      in="SourceGraphic"
-                      in2="BackgroundImageFix"
-                      result="shape"
-                    />
-                    <feGaussianBlur
-                      stdDeviation={32}
-                      result="effect1_foregroundBlur_2044_9"
-                    />
-                  </filter>
-                </defs>
-              </svg>
-            </div>
-            {/* Horizontal lines */}
-            <div className="absolute inset-x-0 top-0 -z-10 h-px bg-linear-to-r from-transparent via-gray-200 to-transparent mix-blend-multiply"></div>
-            <div className="absolute inset-x-0 bottom-0 -z-10 h-px bg-linear-to-r from-transparent via-gray-200 to-transparent mix-blend-multiply"></div>
-            <div className="absolute inset-x-[200px] top-1/2 -z-10 h-px bg-linear-to-r from-transparent via-blue-500/60 to-transparent mix-blend-multiply"></div>
-            <div className="absolute inset-x-0 top-1/2 -z-10 h-px -translate-y-[82px] bg-linear-to-r from-transparent via-gray-200 to-transparent mix-blend-multiply before:absolute before:inset-y-0 before:w-24 before:animate-[line_10s_ease-in-out_infinite_both] before:bg-linear-to-r before:via-blue-500"></div>
-            <div className="absolute inset-x-0 top-1/2 -z-10 h-px translate-y-[82px] bg-linear-to-r from-transparent via-gray-200 to-transparent mix-blend-multiply before:absolute before:inset-y-0 before:w-24 before:animate-[line_10s_ease-in-out_infinite_5s_both] before:bg-linear-to-r before:via-blue-500"></div>
-            {/* Diagonal lines */}
-            <div className="absolute inset-x-[300px] top-1/2 -z-10 h-px rotate-[20deg] bg-linear-to-r from-transparent via-gray-200 to-transparent mix-blend-multiply"></div>
-            <div className="absolute inset-x-[300px] top-1/2 -z-10 h-px -rotate-[20deg] bg-linear-to-r from-transparent via-gray-200 to-transparent mix-blend-multiply"></div>
-            {/* Vertical lines */}
-            <div className="absolute inset-y-0 left-1/2 -z-10 w-px -translate-x-[216px] bg-linear-to-b from-gray-200 to-transparent mix-blend-multiply"></div>
-            <div className="absolute inset-y-0 left-1/2 -z-10 w-px translate-x-[216px] bg-linear-to-t from-gray-200 to-transparent mix-blend-multiply"></div>
-            {/* Logos */}
-            <div className="absolute before:absolute before:-inset-3 before:animate-[spin_3s_linear_infinite] before:rounded-full before:border before:border-transparent before:[mask-composite:exclude_!important] before:[mask:linear-gradient(white_0_0)_padding-box,_linear-gradient(white_0_0)] before:[background:conic-gradient(from_180deg,transparent,var(--color-blue-500))_border-box]">
-              <div className="animate-[breath_8s_ease-in-out_infinite_both]">
-                <div className="flex h-24 w-24 items-center justify-center rounded-full bg-white shadow-lg shadow-black/[0.03] before:absolute before:inset-0 before:m-[8.334%] before:rounded-[inherit] before:border before:border-gray-700/5 before:bg-gray-200/60 before:[mask-image:linear-gradient(to_bottom,black,transparent)]">
-                  <Image
-                    className="relative"
-                    src={Logo01}
-                    width={32}
-                    height={32}
-                    alt="Logo 01"
-                  />
+    <section className="py-20 md:py-32 relative overflow-hidden bg-gradient-to-b from-white to-blue-50/10">
+      {/* Background Elements */}
+      <div className="absolute inset-0">
+        <div className="absolute inset-0 bg-grid-blue-900/[0.02] bg-[size:60px_60px]" />
+      </div>
+
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative z-10">
+        {/* Section Header */}
+        <div className="text-center mb-20">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+            <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+              Global Platform Network
+            </span>
+          </h2>
+          <p className="text-gray-600 text-lg md:text-xl max-w-3xl mx-auto">
+            Seamlessly integrated with industry-leading platforms
+          </p>
+        </div>
+
+        {/* Static Circular Layout */}
+        <div className="relative h-[500px] md:h-[600px] flex items-center justify-center mb-20">
+          {/* Background Circle */}
+          <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">
+            <div className="w-[450px] h-[450px] rounded-full border border-gray-200/50" />
+            <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[350px] h-[350px] rounded-full border border-blue-100/50" />
+            <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[250px] h-[250px] rounded-full border border-purple-100/50" />
+          </div>
+
+          {/* Central Hub */}
+          <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-30">
+            <div className="relative w-48 h-48 rounded-full bg-gradient-to-br from-blue-600 to-purple-600 shadow-2xl shadow-blue-500/30 flex flex-col items-center justify-center">
+              <div className="text-center px-4">
+                <div className="text-white text-3xl font-bold tracking-tight leading-tight">
+                  Hotel
+                </div>
+                <div className="text-white text-2xl font-semibold mt-1">
+                  Platform Hub
+                </div>
+                <div className="text-white/80 text-sm mt-2">
+                  Central Sync Point
                 </div>
               </div>
-            </div>
+              
+              {/* Live Status */}
+              <div className="absolute -bottom-6 left-1/2 -translate-x-1/2">
+                <div className="flex items-center gap-2 bg-white/95 backdrop-blur-sm rounded-full px-4 py-2 shadow-lg">
+                  <div className="relative">
+                    <div className="h-3 w-3 bg-green-500 rounded-full animate-pulse" />
+                    <div className="absolute -inset-1 bg-green-500/30 rounded-full animate-ping" />
+                  </div>
+                  <span className="text-sm font-semibold text-gray-800 whitespace-nowrap">
+                    Live Sync Active
+                  </span>
+                </div>
+              </div>
 
-            <div className="relative flex flex-col">
-              <article className="flex h-full w-full items-center justify-center focus-visible:outline-hidden focus-visible:ring-3 focus-visible:ring-indigo-300">
-                <div className="absolute -translate-x-[136px]">
-                  <div className="animate-[breath_7s_ease-in-out_3s_infinite_both]">
-                    <div className="flex h-16 w-16 items-center justify-center rounded-full bg-white shadow-lg shadow-black/[0.03] before:absolute before:inset-0 before:m-[8.334%] before:rounded-[inherit] before:border before:border-gray-700/5 before:bg-gray-200/60 before:[mask-image:linear-gradient(to_bottom,black,transparent)]">
-                      <Image
-                        className="relative"
-                        src={Logo02}
-                        width={23}
-                        height={22}
-                        alt="Logo 02"
+              {/* Connection Count */}
+              <div className="absolute -top-3 -right-3 bg-gradient-to-r from-amber-500 to-orange-500 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-lg">
+                {mainPlatforms.length}+
+              </div>
+            </div>
+          </div>
+
+          {/* Platform Nodes - Organized Circular Pattern */}
+          {mainPlatforms.map((platform, index) => {
+            const position = getCircularPosition(index, mainPlatforms.length, circleRadius);
+            
+            return (
+              <div
+                key={platform.id}
+                className="absolute left-1/2 top-1/2 z-20"
+                style={{
+                  transform: `translate(calc(-50% + ${position.x}px), calc(-50% + ${position.y}px))`,
+                }}
+                onMouseEnter={() => setHoveredPlatform(platform.id)}
+                onMouseLeave={() => setHoveredPlatform(null)}
+              >
+                <div
+                  className={`h-20 w-20 rounded-full bg-white transition-all duration-300 flex flex-col items-center justify-center cursor-pointer border-2 shadow-lg ${
+                    hoveredPlatform === platform.id 
+                      ? 'shadow-2xl scale-110 border-white ring-2 ring-offset-2 ring-offset-white' 
+                      : 'border-gray-100'
+                  }`}
+                  style={{
+                    backgroundColor: hoveredPlatform === platform.id ? `${platform.color}08` : 'white',
+                    boxShadow: hoveredPlatform === platform.id 
+                      ? `0 20px 40px ${platform.color}30`
+                      : '0 10px 25px rgba(0, 0, 0, 0.1)',
+                    borderColor: hoveredPlatform === platform.id ? platform.color : '#f3f4f6',
+                  }}
+                >
+                  {/* Platform Icon */}
+                  <div 
+                    className="text-2xl mb-1"
+                    style={{ color: platform.color }}
+                  >
+                    {platform.icon}
+                  </div>
+                  
+                  {/* Platform Name */}
+                  <span 
+                    className="font-bold text-sm text-center px-1 leading-tight"
+                    style={{ color: platform.color }}
+                  >
+                    {platform.name}
+                  </span>
+
+                  {/* Connection Status */}
+                  <div className="absolute -top-1 -right-1">
+                    <div className="relative">
+                      <div 
+                        className="h-3 w-3 rounded-full"
+                        style={{ backgroundColor: platform.color }}
                       />
                     </div>
                   </div>
                 </div>
-                <div className="absolute translate-x-[136px]">
-                  <div className="animate-[breath_7s_ease-in-out_3.5s_infinite_both]">
-                    <div className="flex h-16 w-16 items-center justify-center rounded-full bg-white shadow-lg shadow-black/[0.03] before:absolute before:inset-0 before:m-[8.334%] before:rounded-[inherit] before:border before:border-gray-700/5 before:bg-gray-200/60 before:[mask-image:linear-gradient(to_bottom,black,transparent)]">
-                      <Image
-                        className="relative"
-                        src={Logo03}
-                        width={22}
-                        height={22}
-                        alt="Logo 03"
-                      />
+
+                {/* Connection Line */}
+                <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full pointer-events-none">
+                  <svg className="absolute inset-0 w-full h-full overflow-visible">
+                    <line
+                      x1="50%"
+                      y1="50%"
+                      x2="0"
+                      y2="0"
+                      stroke={hoveredPlatform === platform.id ? platform.color : "rgba(59, 130, 246, 0.15)"}
+                      strokeWidth={hoveredPlatform === platform.id ? "2" : "1.5"}
+                      className="transition-all duration-300"
+                    />
+                  </svg>
+                </div>
+
+                {/* Hover Tooltip */}
+                {hoveredPlatform === platform.id && (
+                  <div className="absolute -top-12 left-1/2 -translate-x-1/2 bg-gray-900 text-white text-xs py-2 px-3 rounded-lg whitespace-nowrap shadow-lg z-50">
+                    <div className="relative">
+                      <div className="font-bold">{platform.name}</div>
+                      <div className="absolute -bottom-1 left-1/2 -translate-x-1/2 h-2 w-2 rotate-45 bg-gray-900" />
                     </div>
                   </div>
-                </div>
-                <div className="absolute -translate-x-[216px] -translate-y-[82px]">
-                  <div className="animate-[breath_6s_ease-in-out_3.5s_infinite_both]">
-                    <div className="flex h-20 w-20 items-center justify-center rounded-full bg-white shadow-lg shadow-black/[0.03] before:absolute before:inset-0 before:m-[8.334%] before:rounded-[inherit] before:border before:border-gray-700/5 before:bg-gray-200/60 before:[mask-image:linear-gradient(to_bottom,black,transparent)]">
-                      <Image
-                        className="relative"
-                        src={Logo04}
-                        width={24}
-                        height={22}
-                        alt="Logo 04"
-                      />
-                    </div>
+                )}
+              </div>
+            );
+          })}
+        </div>
+
+        {/* Horizontal Marquee Section */}
+        <div className="mb-20">
+          <div className="text-center mb-10">
+            <h3 className="text-2xl md:text-3xl font-bold text-gray-800 mb-4">
+              Also Partnered With
+            </h3>
+            <p className="text-gray-600">
+              And dozens more industry-leading platforms
+            </p>
+          </div>
+
+          <div className="relative overflow-hidden py-8">
+            {/* Gradient Fades */}
+            <div className="absolute left-0 top-0 bottom-0 w-24 bg-gradient-to-r from-white to-transparent z-10" />
+            <div className="absolute right-0 top-0 bottom-0 w-24 bg-gradient-to-l from-white to-transparent z-10" />
+            
+            {/* Marquee Container */}
+            <div 
+              ref={marqueeRef}
+              className="flex gap-8 animate-marquee whitespace-nowrap"
+            >
+              {/* Double the items for seamless loop */}
+              {[...marqueePlatforms, ...marqueePlatforms].map((platform, index) => (
+                <div
+                  key={`${platform.id}-${index}`}
+                  className="inline-flex items-center gap-3 bg-white rounded-xl px-6 py-4 shadow-lg border border-gray-100 min-w-[200px] hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+                >
+                  <div 
+                    className="text-2xl"
+                    style={{ color: platform.color }}
+                  >
+                    {platform.icon}
+                  </div>
+                  <div>
+                    <div className="font-bold text-gray-800">{platform.name}</div>
+                    <div className="text-xs text-gray-500">Partner Platform</div>
                   </div>
                 </div>
-                <div className="absolute -translate-y-[82px] translate-x-[216px]">
-                  <div className="animate-[breath_6s_ease-in-out_1.5s_infinite_both]">
-                    <div className="flex h-20 w-20 items-center justify-center rounded-full bg-white shadow-lg shadow-black/[0.03] before:absolute before:inset-0 before:m-[8.334%] before:rounded-[inherit] before:border before:border-gray-700/5 before:bg-gray-200/60 before:[mask-image:linear-gradient(to_bottom,black,transparent)]">
-                      <Image
-                        className="relative"
-                        src={Logo05}
-                        width={25}
-                        height={25}
-                        alt="Logo 05"
-                      />
-                    </div>
-                  </div>
-                </div>
-                <div className="absolute translate-x-[216px] translate-y-[82px]">
-                  <div className="animate-[breath_6s_ease-in-out_2s_infinite_both]">
-                    <div className="flex h-20 w-20 items-center justify-center rounded-full bg-white shadow-lg shadow-black/[0.03] before:absolute before:inset-0 before:m-[8.334%] before:rounded-[inherit] before:border before:border-gray-700/5 before:bg-gray-200/60 before:[mask-image:linear-gradient(to_bottom,black,transparent)]">
-                      <Image
-                        className="relative"
-                        src={Logo06}
-                        width={20}
-                        height={18}
-                        alt="Logo 06"
-                      />
-                    </div>
-                  </div>
-                </div>
-                <div className="absolute -translate-x-[216px] translate-y-[82px]">
-                  <div className="animate-[breath_6s_ease-in-out_2.5s_infinite_both]">
-                    <div className="flex h-20 w-20 items-center justify-center rounded-full bg-white shadow-lg shadow-black/[0.03] before:absolute before:inset-0 before:m-[8.334%] before:rounded-[inherit] before:border before:border-gray-700/5 before:bg-gray-200/60 before:[mask-image:linear-gradient(to_bottom,black,transparent)]">
-                      <Image
-                        className="relative"
-                        src={Logo07}
-                        width={25}
-                        height={25}
-                        alt="Logo 07"
-                      />
-                    </div>
-                  </div>
-                </div>
-                <div className="absolute -translate-x-[292px] opacity-40">
-                  <div className="animate-[breath_6s_ease-in-out_2s_infinite_both]">
-                    <div className="flex h-12 w-12 items-center justify-center rounded-full border border-gray-200/60 bg-white shadow-lg">
-                      <Image
-                        className="relative"
-                        src={Logo08}
-                        width={20}
-                        height={20}
-                        alt="Logo 08"
-                      />
-                    </div>
-                  </div>
-                </div>
-                <div className="absolute translate-x-[292px] opacity-40">
-                  <div className="animate-[breath_6s_ease-in-out_4s_infinite_both]">
-                    <div className="flex h-12 w-12 items-center justify-center rounded-full border border-gray-200/60 bg-white shadow-lg">
-                      <Image
-                        className="relative"
-                        src={Logo09}
-                        width={21}
-                        height={13}
-                        alt="Logo 09"
-                      />
-                    </div>
-                  </div>
-                </div>
-              </article>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        {/* Stats Section */}
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-20">
+          {[
+            { label: "Integration Speed", value: "< 30s", desc: "Average setup", color: "from-blue-500 to-cyan-500" },
+            { label: "Sync Frequency", value: "Real-time", desc: "Instant updates", color: "from-purple-500 to-pink-500" },
+            { label: "Platform Coverage", value: "15+", desc: "Direct integrations", color: "from-amber-500 to-orange-500" },
+            { label: "API Reliability", value: "99.99%", desc: "Service uptime", color: "from-emerald-500 to-green-500" },
+          ].map((stat, i) => (
+            <div 
+              key={i}
+              className="bg-white rounded-xl p-6 text-center border border-gray-100 shadow-sm hover:shadow-md transition-shadow duration-300"
+            >
+              <div className={`text-3xl font-bold bg-gradient-to-r ${stat.color} bg-clip-text text-transparent`}>
+                {stat.value}
+              </div>
+              <div className="text-gray-900 font-semibold text-lg mt-2">{stat.label}</div>
+              <div className="text-gray-600 text-sm mt-1">{stat.desc}</div>
+            </div>
+          ))}
+        </div>
+
+        {/* CTA Section */}
+        <div className="text-center">
+          <div className="inline-flex flex-col items-center gap-8">
+            <button className="group relative overflow-hidden">
+              <div className="absolute -inset-4 bg-gradient-to-r from-blue-600 via-purple-600 to-blue-600 rounded-full blur opacity-0 group-hover:opacity-20 transition-opacity duration-500" />
+              <div className="relative inline-flex items-center gap-3 bg-gradient-to-r from-blue-600 to-purple-600 text-white font-bold px-10 py-4 rounded-full hover:shadow-xl hover:scale-105 transition-all duration-300">
+                <span>Start Integrating Today</span>
+                <svg 
+                  className="w-5 h-5 group-hover:translate-x-2 transition-transform" 
+                  fill="none" 
+                  stroke="currentColor" 
+                  viewBox="0 0 24 24"
+                >
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </div>
+            </button>
+            
+            <div className="flex items-center justify-center gap-8 text-sm text-gray-600">
+              <div className="flex items-center gap-2">
+                <div className="h-2 w-2 rounded-full bg-green-500" />
+                <span>Active Connection</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <div className="h-2 w-2 rounded-full bg-blue-500" />
+                <span>Direct Integration</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <div className="h-2 w-2 rounded-full bg-purple-500" />
+                <span>API Partner</span>
+              </div>
             </div>
           </div>
         </div>
       </div>
+
+      <style jsx global>{`
+        @keyframes marquee {
+          0% {
+            transform: translateX(0);
+          }
+          100% {
+            transform: translateX(-50%);
+          }
+        }
+
+        .animate-marquee {
+          animation: marquee 30s linear infinite;
+        }
+
+        @keyframes pulse {
+          0%, 100% { 
+            opacity: 1;
+          }
+          50% { 
+            opacity: 0.5;
+          }
+        }
+
+        .animate-pulse {
+          animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+
+        @keyframes ping {
+          75%, 100% {
+            transform: scale(2);
+            opacity: 0;
+          }
+        }
+
+        .animate-ping {
+          animation: ping 1s cubic-bezier(0, 0, 0.2, 1) infinite;
+        }
+
+        .bg-grid-blue-900\\/\\[0\\.02\\] {
+          background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32' fill='none' stroke='rgb(30 58 138 / 0.02)'%3e%3cpath d='M0 .5H31.5V32'/%3e%3c/svg%3e");
+        }
+
+        /* Pause animation on hover */
+        .animate-marquee:hover {
+          animation-play-state: paused;
+        }
+      `}</style>
     </section>
   );
 }

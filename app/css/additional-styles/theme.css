@@ -1,3 +1,15 @@
+/* Viewport-based scroll snap scrolling */
+html {
+  scroll-behavior: smooth;
+  scroll-snap-type: y mandatory;
+  overflow-y: scroll;
+  overflow-x: hidden;
+}
+
+body {
+  overflow-x: hidden;
+}
+
 /* Scrollspy links */
 [data-scrollspy-link].scrollspy-active {
   @apply text-blue-500 font-medium;

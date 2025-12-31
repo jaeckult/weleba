@@ -1,207 +1,918 @@
-@import 'tailwindcss';
+  @import 'tailwindcss';
 
-/* Additional styles */
-@import './additional-styles/utility-patterns.css' layer(components);
-@import './additional-styles/theme.css';
+  /* Additional styles */
+  @import './additional-styles/utility-patterns.css' layer(components);
+  @import './additional-styles/theme.css';
 
-@plugin "@tailwindcss/forms" {
-  strategy: base;
-}
+  @plugin "@tailwindcss/forms" {
+    strategy: base;
+  }
 
-@theme {
-  --font-inter: Inter, sans-serif;
-  --font-mono: Roboto Mono, monospace;
+  @theme {
+    --font-inter: Inter, sans-serif;
+    --font-mono: Roboto Mono, monospace;
 
-  --text-xs: 0.75rem;
-  --text-xs--line-height: 1.5;
-  --text-sm: 0.875rem;
-  --text-sm--line-height: 1.5715;
-  --text-base: 1rem;
-  --text-base--line-height: 1.5;
-  --text-base--letter-spacing: -0.017em;
-  --text-lg: 1.125rem;
-  --text-lg--line-height: 1.5;
-  --text-lg--letter-spacing: -0.017em;
-  --text-xl: 1.25rem;
-  --text-xl--line-height: 1.5;
-  --text-xl--letter-spacing: -0.017em;
-  --text-2xl: 1.5rem;
-  --text-2xl--line-height: 1.415;
-  --text-2xl--letter-spacing: -0.037em;
-  --text-3xl: 1.875rem;
-  --text-3xl--line-height: 1.3333;
-  --text-3xl--letter-spacing: -0.037em;
-  --text-4xl: 2.25rem;
-  --text-4xl--line-height: 1.2777;
-  --text-4xl--letter-spacing: -0.037em;
-  --text-5xl: 3rem;
-  --text-5xl--line-height: 1;
-  --text-5xl--letter-spacing: -0.037em;
-  --text-6xl: 4rem;
-  --text-6xl--line-height: 1;
-  --text-6xl--letter-spacing: -0.037em;
-  --text-7xl: 4.5rem;
-  --text-7xl--line-height: 1;
-  --text-7xl--letter-spacing: -0.037em;
+    --text-xs: 0.75rem;
+    --text-xs--line-height: 1.5;
+    --text-sm: 0.875rem;
+    --text-sm--line-height: 1.5715;
+    --text-base: 1rem;
+    --text-base--line-height: 1.5;
+    --text-base--letter-spacing: -0.017em;
+    --text-lg: 1.125rem;
+    --text-lg--line-height: 1.5;
+    --text-lg--letter-spacing: -0.017em;
+    --text-xl: 1.25rem;
+    --text-xl--line-height: 1.5;
+    --text-xl--letter-spacing: -0.017em;
+    --text-2xl: 1.5rem;
+    --text-2xl--line-height: 1.415;
+    --text-2xl--letter-spacing: -0.037em;
+    --text-3xl: 1.875rem;
+    --text-3xl--line-height: 1.3333;
+    --text-3xl--letter-spacing: -0.037em;
+    --text-4xl: 2.25rem;
+    --text-4xl--line-height: 1.2777;
+    --text-4xl--letter-spacing: -0.037em;
+    --text-5xl: 3rem;
+    --text-5xl--line-height: 1;
+    --text-5xl--letter-spacing: -0.037em;
+    --text-6xl: 4rem;
+    --text-6xl--line-height: 1;
+    --text-6xl--letter-spacing: -0.037em;
+    --text-7xl: 4.5rem;
+    --text-7xl--line-height: 1;
+    --text-7xl--letter-spacing: -0.037em;
 
-  --animate-code-1: code-1;
-  --animate-code-2: code-2;
-  --animate-code-3: code-3;
-  --animate-code-4: code-4;
-  --animate-code-5: code-5;
-  --animate-code-6: code-6;
-  --animate-breath: breath;
-  --animate-float: float;
-  --animate-line: line;
-  --animate-infinite-scroll: infinite-scroll;  
+    --animate-code-1: code-1;
+    --animate-code-2: code-2;
+    --animate-code-3: code-3;
+    --animate-code-4: code-4;
+    --animate-code-5: code-5;
+    --animate-code-6: code-6;
+    --animate-breath: breath;
+    --animate-float: float;
+    --animate-line: line;
+    --animate-infinite-scroll: infinite-scroll;  
 
-  @keyframes code-1 {
-    0% {
-      opacity: 0;
+    @keyframes code-1 {
+      0% {
+        opacity: 0;
+      }
+      2.5% {
+        opacity: 1;
+      }
+      97.5% {
+        opacity: 1;
+      }
+      100% {
+        opacity: 0;
+      }
     }
-    2.5% {
-      opacity: 1;
+    @keyframes code-2 {
+      16.2% {
+        opacity: 0;
+      }
+      18.75% {
+        opacity: 1;
+      }
+      97.5% {
+        opacity: 1;
+      }
+      100% {
+        opacity: 0;
+      }
     }
-    97.5% {
-      opacity: 1;
+    @keyframes code-3 {
+      32.5% {
+        opacity: 0;
+      }
+      35% {
+        opacity: 1;
+      }
+      97.5% {
+        opacity: 1;
+      }
+      100% {
+        opacity: 0;
+      }
     }
-    100% {
-      opacity: 0;
+    @keyframes code-4 {
+      48.75% {
+        opacity: 0;
+      }
+      51.25% {
+        opacity: 1;
+      }
+      97.5% {
+        opacity: 1;
+      }
+      100% {
+        opacity: 0;
+      }
+    }
+    @keyframes code-5 {
+      65% {
+        opacity: 0;
+      }
+      72.5% {
+        opacity: 1;
+      }
+      97.5% {
+        opacity: 1;
+      }
+      100% {
+        opacity: 0;
+      }
+    }
+    @keyframes code-6 {
+      81.25% {
+        opacity: 0;
+      }
+      83.75% {
+        opacity: 1;
+      }
+      97.5% {
+        opacity: 1;
+      }
+      100% {
+        opacity: 0;
+      }
+    }
+    @keyframes breath {
+      0%,
+      100% {
+        transform: scale(0.95);
+      }
+      50% {
+        transform: scale(1.1);
+      }
+    }
+    @keyframes float {
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-5%);
+      }
+    }
+    @keyframes line {
+      0%,
+      100% {
+        left: 0;
+        opacity: 0;
+      }
+      50% {
+        left: 100%;
+        transform: translateX(-100%);
+      }
+      10%,
+      40%,
+      60%,
+      90% {
+        opacity: 0;
+      }
+      25%,
+      75% {
+        opacity: 1;
+      }
+    }
+    @keyframes infinite-scroll {
+      from {
+        transform: translateX(0);
+      }
+      to {
+        transform: translateX(-100%);
+      }
+    }
+    @keyframes fade-in-up {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    --animate-fade-in-up: fade-in-up;
+  }
+
+  /*
+    The default border color has changed to `currentColor` in Tailwind CSS v4,
+    so we've added these compatibility styles to make sure everything still
+    looks the same as it did with Tailwind CSS v3.
+
+    If we ever want to remove these styles, we need to add an explicit border
+    color utility to any element that depends on these defaults.
+  */
+  @layer base {
+    *,
+    ::after,
+    ::before,
+    ::backdrop,
+    ::file-selector-button {
+      border-color: var(--color-gray-200, currentColor);
+    }
+    
+    /* Scroll snap container styles */
+    .scroll-snap-container {
+      scroll-snap-type: y mandatory;
+      scroll-behavior: smooth;
+      overflow-y: scroll;
+      height: 100vh;
+    }
+    
+    /* Respect reduced motion preferences */
+    @media (prefers-reduced-motion: reduce) {
+      .scroll-snap-container {
+        scroll-behavior: auto;
+      }
+      
+      .scroll-section {
+        animation: none !important;
+      }
     }
   }
-  @keyframes code-2 {
-    16.2% {
+
+  @layer components {
+    /* Scroll snap section styles */
+    .scroll-section {
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      position: relative;
+    }
+    
+    /* Section entrance animation */
+    .scroll-section-animate {
       opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
     }
-    18.75% {
+    
+    .scroll-section-animate.is-visible {
       opacity: 1;
-    }
-    97.5% {
-      opacity: 1;
-    }
-    100% {
-      opacity: 0;
-    }
-  }
-  @keyframes code-3 {
-    32.5% {
-      opacity: 0;
-    }
-    35% {
-      opacity: 1;
-    }
-    97.5% {
-      opacity: 1;
-    }
-    100% {
-      opacity: 0;
-    }
-  }
-  @keyframes code-4 {
-    48.75% {
-      opacity: 0;
-    }
-    51.25% {
-      opacity: 1;
-    }
-    97.5% {
-      opacity: 1;
-    }
-    100% {
-      opacity: 0;
-    }
-  }
-  @keyframes code-5 {
-    65% {
-      opacity: 0;
-    }
-    72.5% {
-      opacity: 1;
-    }
-    97.5% {
-      opacity: 1;
-    }
-    100% {
-      opacity: 0;
-    }
-  }
-  @keyframes code-6 {
-    81.25% {
-      opacity: 0;
-    }
-    83.75% {
-      opacity: 1;
-    }
-    97.5% {
-      opacity: 1;
-    }
-    100% {
-      opacity: 0;
-    }
-  }
-  @keyframes breath {
-    0%,
-    100% {
-      transform: scale(0.95);
-    }
-    50% {
-      transform: scale(1.1);
-    }
-  }
-  @keyframes float {
-    0%,
-    100% {
       transform: translateY(0);
     }
-    50% {
-      transform: translateY(-5%);
+    
+    /* Respect reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      .scroll-section-animate {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
     }
-  }
-  @keyframes line {
-    0%,
-    100% {
+    
+    /* Background transitions for sections */
+    .section-bg-light {
+      background: linear-gradient(to bottom, #ffffff 0%, #f9fafb 100%);
+    }
+    
+    .section-bg-gray {
+      background: linear-gradient(to bottom, #f9fafb 0%, #f3f4f6 100%);
+    }
+    
+    .section-bg-dark {
+      background: linear-gradient(to bottom, #111827 0%, #1f2937 100%);
+    }
+    
+    .section-bg-blue {
+      background: linear-gradient(to bottom, #eff6ff 0%, #dbeafe 100%);
+    }
+    
+    /* ============================================
+      RESISTANCE SCROLL SYSTEM
+      ============================================ */
+    
+    /* Container with resistance-based scrolling */
+    .resistance-scroll-container {
+      height: 100vh;
+      overflow-y: scroll;
+      overflow-x: hidden;
+      scroll-snap-type: y mandatory;
+      scroll-behavior: auto; /* Disabled for custom scroll control */
+      position: relative;
+      
+      /* Hide scrollbar for cleaner look */
+      scrollbar-width: none; /* Firefox */
+      -ms-overflow-style: none; /* IE/Edge */
+    }
+    
+    .resistance-scroll-container::-webkit-scrollbar {
+      display: none; /* Chrome/Safari */
+    }
+    
+    /* Individual scroll sections */
+    .resistance-scroll-section {
+      min-height: 100vh;
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      overflow: hidden;
+      
+      /* Slow, deliberate transition for scale and opacity */
+      transition: 
+        transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1),
+        opacity 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+      
+      /* Initial state */
+      transform: scale(0.96);
+      opacity: 0.3;
+      transform-origin: center center;
+    }
+    
+    /* Content wrapper inside section */
+    .resistance-section-content {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+    }
+    
+    /* Background decorative text - Sequential visibility */
+    .resistance-bg-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) translateY(20px) scale(1.05);
+      z-index: 1;
+      pointer-events: none;
+      user-select: none;
+      
+      /* Typography */
+      font-size: clamp(6rem, 15vw, 14rem);
+      font-weight: 900;
+      line-height: 1;
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+      color: currentColor;
+      
+      /* Invisible by default */
+      opacity: 0;
+      
+      /* Smooth entry/exit animations */
+      transition: 
+        transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1),
+        opacity 0.8s cubic-bezier(0.2, 0.8, 0.2, 1),
+        filter 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+      
+      /* Prevent text selection and interaction */
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      white-space: nowrap;
+      
+      /* Ensure it stays behind content */
+      isolation: isolate;
+    }
+    
+    /* Active state - only visible when section is active */
+    .resistance-bg-text.is-active {
+      opacity: 0.1;
+      transform: translate(-50%, -50%) translateY(0) scale(1);
+      filter: blur(0);
+    }
+    
+    /* Exiting state - fade out with slight scale down */
+    .resistance-bg-text.is-exiting {
+      opacity: 0;
+      transform: translate(-50%, -50%) translateY(-10px) scale(0.98);
+      filter: blur(1px);
+    }
+    
+    /* Responsive background text sizing */
+    @media (max-width: 768px) {
+      .resistance-bg-text {
+        font-size: clamp(4rem, 15vw, 8rem);
+      }
+    }
+    
+    /* Respect reduced motion preferences */
+    @media (prefers-reduced-motion: reduce) {
+      .resistance-scroll-container {
+        scroll-behavior: auto;
+      }
+      
+      .resistance-scroll-section {
+        transform: scale(1) !important;
+        opacity: 1 !important;
+        transition: none !important;
+      }
+      
+      .resistance-bg-text {
+        opacity: 0 !important;
+        transform: translate(-50%, -50%) !important;
+        filter: none !important;
+        transition: none !important;
+      }
+      
+      .resistance-bg-text.is-active {
+        opacity: 0.08 !important;
+      }
+    }
+    
+    /* Ensure proper stacking context */
+    .resistance-scroll-section::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+    }
+    
+    /* ============================================
+      CONSTRUCTION SCROLL SYSTEM
+      Natural scrolling with progressive reveal
+      ============================================ */
+    
+    /* Construction scroll container - natural continuous scroll */
+    .construction-scroll-container {
+      position: relative;
+      width: 100%;
+      min-height: 100vh;
+    }
+    
+    /* Section - constructs as you scroll */
+    .construction-scroll-section {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      min-height: 100vh;
+      max-height: 100vh;
+      overflow: hidden;
+      scroll-snap-align: start;
+      
+      /* CSS custom property for scroll progress */
+      --scroll-progress: 0;
+      
+      /* Create stacking context */
+      isolation: isolate;
+    }
+    
+    /* Background text - builds character by character */
+    .construction-bg-text {
+      position: absolute;
+      top: 10%;
+      left: 50%;
+      transform: translate(-50%, 0) scale(0.98);
+      z-index: 0;
+      pointer-events: none;
+      user-select: none;
+      
+      /* Typography */
+      font-size: clamp(6rem, 15vw, 14rem);
+      font-weight: 900;
+      line-height: 1;
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+      color: currentColor;
+      
+      /* Start invisible with blur */
+      opacity: 0;
+      filter: blur(8px);
+      
+      /* Clip path for character-by-character reveal */
+      clip-path: inset(0 100% 0 0);
+      
+      /* Smooth, elegant transition */
+      transition: 
+        opacity 1s cubic-bezier(0.4, 0, 0.2, 1),
+        clip-path 1.5s cubic-bezier(0.4, 0, 0.2, 1),
+        transform 1s cubic-bezier(0.4, 0, 0.2, 1),
+        filter 1s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    /* Background text visible state */
+    .construction-bg-text.is-visible {
+      opacity: 0.05;
+      clip-path: inset(0 0 0 0);
+      transform: translate(-50%, 0) scale(1);
+      filter: blur(0);
+    }
+    
+    /* Content wrapper - fades in and slides up */
+    .construction-section-content {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      height: 100%;
+      isolation: isolate;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      
+      /* Start state - invisible with blur and offset */
+      opacity: 0;
+      transform: translateY(60px) scale(0.97);
+      filter: blur(4px);
+      
+      /* Smooth, elegant transition */
+      transition: 
+        opacity 1.2s cubic-bezier(0.4, 0, 0.2, 1),
+        transform 1.2s cubic-bezier(0.4, 0, 0.2, 1),
+        filter 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    /* Responsive scaling for smaller viewport heights */
+    @media (max-height: 800px) {
+      .construction-section-content {
+        scale: 0.9;
+      }
+    }
+    
+    @media (max-height: 700px) {
+      .construction-section-content {
+        scale: 0.8;
+      }
+    }
+    
+    @media (max-height: 600px) {
+      .construction-section-content {
+        scale: 0.7;
+      }
+    }
+    
+    /* Content visible state - fully revealed */
+    .construction-section-content.is-visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      filter: blur(0);
+    }
+    
+    /* Individual construction items - staggered reveal */
+    .construction-item {
+      opacity: 0;
+      transform: translateY(40px) scale(0.96);
+      filter: blur(2px);
+      transition: 
+        opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1),
+        transform 0.8s cubic-bezier(0.4, 0, 0.2, 1),
+        filter 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .construction-item.is-constructed {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      filter: blur(0);
+    }
+    
+    /* Stagger delays for construction items - smoother cascade */
+    .construction-item:nth-child(1) { transition-delay: 0s; }
+    .construction-item:nth-child(2) { transition-delay: 0.08s; }
+    .construction-item:nth-child(3) { transition-delay: 0.16s; }
+    .construction-item:nth-child(4) { transition-delay: 0.24s; }
+    .construction-item:nth-child(5) { transition-delay: 0.32s; }
+    .construction-item:nth-child(6) { transition-delay: 0.4s; }
+    .construction-item:nth-child(7) { transition-delay: 0.48s; }
+    .construction-item:nth-child(8) { transition-delay: 0.56s; }
+    .construction-item:nth-child(9) { transition-delay: 0.64s; }
+    .construction-item:nth-child(10) { transition-delay: 0.72s; }
+    .construction-item:nth-child(11) { transition-delay: 0.8s; }
+    .construction-item:nth-child(12) { transition-delay: 0.88s; }
+    
+    /* Card construction - builds from bottom with shadow */
+    .construction-card {
+      opacity: 0;
+      transform: translateY(60px) scale(0.9) rotateX(10deg);
+      filter: blur(4px);
+      box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+      transition: 
+        opacity 1s cubic-bezier(0.4, 0, 0.2, 1),
+        transform 1s cubic-bezier(0.4, 0, 0.2, 1),
+        filter 1s cubic-bezier(0.4, 0, 0.2, 1),
+        box-shadow 1s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .construction-card.is-constructed {
+      opacity: 1;
+      transform: translateY(0) scale(1) rotateX(0);
+      filter: blur(0);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+    
+    /* Image construction - fade in with scale */
+    .construction-image {
+      opacity: 0;
+      transform: scale(0.8);
+      filter: blur(8px) grayscale(100%);
+      transition: 
+        opacity 1.2s cubic-bezier(0.4, 0, 0.2, 1),
+        transform 1.2s cubic-bezier(0.4, 0, 0.2, 1),
+        filter 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .construction-image.is-constructed {
+      opacity: 1;
+      transform: scale(1);
+      filter: blur(0) grayscale(0%);
+    }
+    
+    /* Heading construction - slide in from left with clip */
+    .construction-heading {
+      opacity: 0;
+      transform: translateX(-40px);
+      clip-path: inset(0 100% 0 0);
+      transition: 
+        opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1),
+        transform 0.8s cubic-bezier(0.4, 0, 0.2, 1),
+        clip-path 1s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .construction-heading.is-constructed {
+      opacity: 1;
+      transform: translateX(0);
+      clip-path: inset(0 0 0 0);
+    }
+    
+    /* Text construction - fade in with slight blur */
+    .construction-text {
+      opacity: 0;
+      transform: translateY(20px);
+      filter: blur(3px);
+      transition: 
+        opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1),
+        transform 0.8s cubic-bezier(0.4, 0, 0.2, 1),
+        filter 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .construction-text.is-constructed {
+      opacity: 1;
+      transform: translateY(0);
+      filter: blur(0);
+    }
+    
+    /* Button construction - pop in with bounce */
+    .construction-button {
+      opacity: 0;
+      transform: scale(0.8) translateY(20px);
+      transition: 
+        opacity 0.6s cubic-bezier(0.4, 0, 0.2, 1),
+        transform 0.8s cubic-bezier(0.34, 1.56, 0.64, 1); /* Bounce easing */
+    }
+    
+    .construction-button.is-constructed {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+    }
+    
+    /* Icon construction - rotate and scale in */
+    .construction-icon {
+      opacity: 0;
+      transform: scale(0) rotate(-180deg);
+      transition: 
+        opacity 0.6s cubic-bezier(0.4, 0, 0.2, 1),
+        transform 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    
+    .construction-icon.is-constructed {
+      opacity: 1;
+      transform: scale(1) rotate(0);
+    }
+    
+    /* Grid construction - items appear in wave pattern */
+    .construction-grid {
+      display: grid;
+    }
+    
+    .construction-grid > * {
+      opacity: 0;
+      transform: translateY(40px) scale(0.95);
+      filter: blur(2px);
+      transition: 
+        opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1),
+        transform 0.8s cubic-bezier(0.4, 0, 0.2, 1),
+        filter 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .construction-grid.is-constructed > * {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      filter: blur(0);
+    }
+    
+    /* Wave delays for grid items */
+    .construction-grid.is-constructed > *:nth-child(1) { transition-delay: 0s; }
+    .construction-grid.is-constructed > *:nth-child(2) { transition-delay: 0.1s; }
+    .construction-grid.is-constructed > *:nth-child(3) { transition-delay: 0.2s; }
+    .construction-grid.is-constructed > *:nth-child(4) { transition-delay: 0.3s; }
+    .construction-grid.is-constructed > *:nth-child(5) { transition-delay: 0.1s; }
+    .construction-grid.is-constructed > *:nth-child(6) { transition-delay: 0.2s; }
+    .construction-grid.is-constructed > *:nth-child(7) { transition-delay: 0.3s; }
+    .construction-grid.is-constructed > *:nth-child(8) { transition-delay: 0.4s; }
+    .construction-grid.is-constructed > *:nth-child(9) { transition-delay: 0.2s; }
+    .construction-grid.is-constructed > *:nth-child(10) { transition-delay: 0.3s; }
+    .construction-grid.is-constructed > *:nth-child(11) { transition-delay: 0.4s; }
+    .construction-grid.is-constructed > *:nth-child(12) { transition-delay: 0.5s; }
+    
+    /* Progressive line drawing effect */
+    .construction-line {
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .construction-line::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
       left: 0;
+      width: 100%;
+      height: 2px;
+      background: currentColor;
+      transform: scaleX(0);
+      transform-origin: left;
       opacity: 0;
+      transition: 
+        transform 1s cubic-bezier(0.4, 0, 0.2, 1),
+        opacity 0.6s cubic-bezier(0.4, 0, 0.2, 1);
     }
-    50% {
-      left: 100%;
-      transform: translateX(-100%);
-    }
-    10%,
-    40%,
-    60%,
-    90% {
-      opacity: 0;
-    }
-    25%,
-    75% {
+    
+    .construction-line.is-constructed::after {
+      transform: scaleX(1);
       opacity: 1;
     }
+    
+    /* Counter animation - numbers count up */
+    .construction-counter {
+      font-variant-numeric: tabular-nums;
+    }
+    
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+      .construction-bg-text {
+        font-size: clamp(4rem, 15vw, 8rem);
+      }
+      
+      .construction-scroll-section {
+        padding: 1rem 0;
+      }
+    }
+    
+    /* Respect reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      .construction-bg-text,
+      .construction-section-content,
+      .construction-item,
+      .construction-line::after {
+        transition: none !important;
+      }
+      
+      .construction-bg-text.is-visible,
+      .construction-section-content.is-visible,
+      .construction-item.is-constructed {
+        opacity: 1 !important;
+        transform: none !important;
+        clip-path: none !important;
+      }
+    }
+    
+    /* ============================================
+       PINNED SCROLL SYSTEM
+       Sections that lock and reveal content progressively
+       ============================================ */
+    
+    /* Pinned section - locks to viewport */
+    .pinned-scroll-section {
+      min-height: 100vh;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      isolation: isolate;
+    }
+    
+    /* Steps container - holds all steps */
+    .pinned-steps-container {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    /* Individual step - only one visible at a time */
+    .pinned-step {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 100%;
+      max-width: 1280px;
+      padding: 2rem;
+      z-index: 10;
+      
+      /* Initial state - invisible */
+      opacity: 0;
+      
+      /* Will be animated by GSAP */
+      will-change: opacity, transform;
+    }
+    
+    /* Background text for pinned steps */
+    .pinned-bg-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 0;
+      pointer-events: none;
+      user-select: none;
+      
+      /* Typography */
+      font-size: clamp(6rem, 15vw, 14rem);
+      font-weight: 900;
+      line-height: 1;
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+      color: currentColor;
+      
+      /* Initial state */
+      opacity: 0;
+      
+      /* Will be animated by GSAP */
+      will-change: opacity, transform;
+    }
+    
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+      .pinned-bg-text {
+        font-size: clamp(4rem, 15vw, 8rem);
+      }
+      
+      .pinned-step {
+        padding: 1rem;
+      }
+    }
+    
+    /* Respect reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      .pinned-step,
+      .pinned-bg-text {
+        opacity: 1 !important;
+        transform: translate(-50%, -50%) !important;
+      }
+      
+      .pinned-step:not(:first-child) {
+        display: none;
+      }
+    }
   }
-  @keyframes infinite-scroll {
+
+  /* ============================================
+     Dropdown Animations
+     ============================================ */
+  
+  @keyframes slideInRight {
     from {
-      transform: translateX(0);
+      opacity: 0;
+      transform: translateX(-10px) translateY(-50%);
     }
     to {
-      transform: translateX(-100%);
+      opacity: 1;
+      transform: translateX(0) translateY(-50%);
     }
   }
-}
 
-/*
-  The default border color has changed to `currentColor` in Tailwind CSS v4,
-  so we've added these compatibility styles to make sure everything still
-  looks the same as it did with Tailwind CSS v3.
-
-  If we ever want to remove these styles, we need to add an explicit border
-  color utility to any element that depends on these defaults.
-*/
-@layer base {
-  *,
-  ::after,
-  ::before,
-  ::backdrop,
-  ::file-selector-button {
-    border-color: var(--color-gray-200, currentColor);
+  @keyframes slideInLeft {
+    from {
+      opacity: 0;
+      transform: translateX(10px) translateY(-50%);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0) translateY(-50%);
+    }
   }
-}
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-slideInRight {
+    animation: slideInRight 0.2s ease-out forwards;
+  }
+
+  .animate-slideInLeft {
+    animation: slideInLeft 0.2s ease-out forwards;
+  }
+
+  .animate-fadeIn {
+    animation: fadeIn 0.2s ease-out forwards;
+  }

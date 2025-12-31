@@ -7,7 +7,7 @@ export default function LargeTestimonial() {
       <div className="mx-auto max-w-2xl px-4 sm:px-6">
         <div className="py-12 md:py-20">
           <div className="space-y-3 text-center">
-            <div className="relative inline-flex">
+            <div className="construction-item relative inline-flex">
               <svg
                 className="absolute -left-6 -top-2 -z-10"
                 width={40}
@@ -22,24 +22,25 @@ export default function LargeTestimonial() {
                 />
               </svg>
               <Image
-                className="rounded-full"
+                className="construction-image rounded-full"
                 src={TestimonialImg}
                 width={48}
                 height={48}
                 alt="Large testimonial"
               />
             </div>
-            <p className="text-2xl font-bold text-gray-900">
-              “Simple has simplified my life in more ways than one. From
-              managing my sites to{" "}
-              <em className="italic text-gray-500">keeping track of tasks</em>,
-              it's become my go-to tool for everything.”
+            <p className="construction-text text-2xl font-bold text-gray-900">
+              "This platform transformed how we manage our hotel. The seamless 
+              Airbnb and Booking.com integration eliminated double-bookings, and 
+              our{" "}
+              <em className="italic text-gray-500">revenue increased by 35%</em> 
+              within the first quarter."
             </p>
             <div className="text-sm font-medium text-gray-500">
-              <span className="text-gray-700">Mary Sullivan</span>{" "}
+              <span className="text-gray-700">Sarah Martinez</span>{" "}
               <span className="text-gray-400">/</span>{" "}
               <a className="text-blue-500" href="#0">
-                CTO at Microsoft
+                General Manager at Grand Vista Hotel
               </a>
             </div>
           </div>
