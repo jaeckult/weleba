@@ -317,7 +317,7 @@ export default function AboutPage() {
             {journey.map((item, index) => (
               <div
                 key={index}
-                ref={el => journeyRef.current[index] = el}
+                ref={el => { journeyRef.current[index] = el; }}
                 className="relative group"
               >
                 {/* Decorative background glow */}
@@ -407,7 +407,7 @@ export default function AboutPage() {
             {values.map((value, index) => (
               <div
                 key={index}
-                ref={el => valuesRef.current[index] = el}
+                ref={el => { valuesRef.current[index] = el; }}
                 className="relative group"
               >
                 {/* Main card */}

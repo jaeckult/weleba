@@ -86,8 +86,9 @@ export default function ResistanceScrollContainer({ children }: ResistanceScroll
       });
 
       if (closestSection && minDistance > SNAP_THRESHOLD) {
-        const rect = closestSection.getBoundingClientRect();
-        const sectionTop = closestSection.getBoundingClientRect().top + currentScroll - container.getBoundingClientRect().top;
+        const section = closestSection as Element;
+        const rect = section.getBoundingClientRect();
+        const sectionTop = section.getBoundingClientRect().top + currentScroll - container.getBoundingClientRect().top;
         
         scrollTargetRef.current = sectionTop;
         currentScrollRef.current = currentScroll;

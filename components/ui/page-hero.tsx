@@ -5,16 +5,18 @@ interface PageHeroProps {
   description: string;
   badge?: string;
   gradient?: string;
+  className?: string;
 }
 
 export default function PageHero({ 
   title, 
   description, 
   badge,
-  gradient = "from-blue-600 to-purple-600"
+  gradient = "from-blue-600 to-purple-600",
+  className = ""
 }: PageHeroProps) {
   return (
-    <section className="relative pt-32 pb-20 overflow-hidden">
+    <section className={`relative pt-32 pb-20 overflow-hidden ${className}`}>
       {/* Background gradient */}
       <div className={`absolute inset-0 bg-gradient-to-br ${gradient} opacity-5`} />
       

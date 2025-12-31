@@ -13,7 +13,7 @@ if (typeof window !== 'undefined') {
 export default function PinnedScrollPage() {
   const containerRef = useRef<HTMLDivElement>(null);
   const heroRef = useRef<HTMLDivElement>(null);
-  const infoSectionsRef = useRef<(HTMLDivElement | null)[]>([]);
+  const infoSectionsRef = useRef<(HTMLElement | null)[]>([]);
 
   useEffect(() => {
     if (!containerRef.current) return;
@@ -218,7 +218,7 @@ export default function PinnedScrollPage() {
 
       {/* Construction Section 1: Mechanics */}
       <section 
-        ref={el => infoSectionsRef.current[0] = el}
+        ref={el => { infoSectionsRef.current[0] = el; }}
         className="min-h-screen relative bg-gradient-to-b from-slate-900 via-blue-950 to-slate-950 overflow-hidden construction-scroll-section"
       >
         {/* Background decorative text - CONSTRUCTION */}
@@ -303,7 +303,7 @@ export default function PinnedScrollPage() {
 
       {/* Construction Section 2: Implementation */}
       <section 
-        ref={el => infoSectionsRef.current[1] = el}
+        ref={el => { infoSectionsRef.current[1] = el; }}
         className="min-h-screen relative bg-gradient-to-b from-slate-950 to-gray-900 overflow-hidden construction-scroll-section"
       >
         {/* Background decorative text - IMPLEMENTATION */}
@@ -389,7 +389,7 @@ export default function PinnedScrollPage() {
 
       {/* Construction Section 3: Showcase */}
       <section 
-        ref={el => infoSectionsRef.current[2] = el}
+        ref={el => { infoSectionsRef.current[2] = el; }}
         className="min-h-screen relative bg-gradient-to-b from-gray-900 to-slate-950 overflow-hidden construction-scroll-section"
       >
         {/* Background decorative text - SHOWCASE */}
